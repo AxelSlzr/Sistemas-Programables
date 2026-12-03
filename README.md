@@ -10,6 +10,7 @@
   - Diego Martínez Caudillo
   - Axel Salazar
 - **Video demostrativo:** [COMPLETAR: link de YouTube o Drive]
+- **Repositorio:** <https://github.com/AxelSlzr/Sistemas-Programables>
 - **Reporte final:** [`Docs/Reporte Final.docx`](Docs/Reporte%20Final.docx)
 
 ---
@@ -37,6 +38,14 @@ El corazón del sistema es el enlace **ESP-NOW** entre los dos ESP32. Es un prot
 | **ESP-NOW** ✅ | Directo ESP32 → ESP32, milisegundos de latencia, bajo consumo, decenas de metros de alcance. |
 
 Detalles: [`Servidor/comunicacion_espnow.md`](Servidor/comunicacion_espnow.md).
+
+## ¿Y MQTT, Firebase e IA?
+
+En la propuesta inicial estaban contemplados, pero al probar el prototipo cambiamos el enfoque:
+
+- **MQTT → ESP-NOW:** MQTT necesita broker y Wi-Fi/internet; en un carro no hay red y el aviso se puede tardar. ESP-NOW conecta las ESP32 directo, sin broker. En lugar de tópicos, hay un solo mensaje `pir,dist,ir`.
+- **Firebase:** no lo usamos porque el sistema tiene que reaccionar en el momento sin depender de señal. Queda como mejora futura para guardar un historial de alarmas.
+- **IA:** la visión con ESP32-CAM + PC agregaba retraso y dependía de una computadora. La decisión la toma la lógica del receptor (fusión de 3 sensores, mediana, histéresis y alarma con 2 o más sensores), que corre en la propia ESP32. No es aprendizaje automático, es fusión de sensores con reglas.
 
 ## ¿Por qué el teléfono y no actuadores físicos?
 

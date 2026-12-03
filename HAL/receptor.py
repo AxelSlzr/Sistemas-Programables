@@ -2,7 +2,7 @@
 # Proyecto: BlindSpot AI (BS-AI) - Detector de Personas en Puntos Ciegos
 # Objetivo: Recibir datos via ESP-NOW, calcular zonas de riesgo con histeresis,
 #           fusionar los 3 sensores y mostrar alertas en pantalla OLED.
-# Integrantes: Axel y Diego
+# Integrantes: Diego Martinez Caudillo y Axel Salazar
 # ==============================================================================
 import network, espnow, machine
 from machine import Pin, I2C

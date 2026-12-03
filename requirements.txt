@@ -1,2 +1,7 @@
+# ==============================================================================
+# Proyecto: BlindSpot AI (BS-AI) - Detector de Personas en Puntos Ciegos
+# Objetivo: Herramientas de PC para grabar MicroPython y cargar el codigo a las ESP32.
+# Integrantes: Diego Martinez Caudillo y Axel Salazar
+# ==============================================================================
 esptool==4.8.1
 mpremote==1.24.1

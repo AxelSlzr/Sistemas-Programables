@@ -1,3 +1,9 @@
+# ==============================================================================
+# Proyecto: BlindSpot AI (BS-AI) - Detector de Personas en Puntos Ciegos
+# Objetivo: Archivos que Git no debe subir al repositorio.
+# Integrantes: Diego Martinez Caudillo y Axel Salazar
+# ==============================================================================
+
 # Python / herramientas
 __pycache__/
 *.pyc

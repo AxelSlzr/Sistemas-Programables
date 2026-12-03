@@ -2,7 +2,7 @@
 
 - **Proyecto:** BlindSpot AI (BS-AI)
 - **Objetivo:** Documentar el protocolo de comunicación peer-to-peer entre los microcontroladores ESP32.
-- **Integrantes:** Axel y Diego
+- **Integrantes:** Diego Martínez Caudillo y Axel Salazar
 
 > La carpeta se llama `Servidor/` por la plantilla del curso, pero el sistema **no usa servidor**: las dos tarjetas se comunican directamente entre sí por ESP-NOW.
 

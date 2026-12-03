@@ -2,7 +2,7 @@
 # Proyecto: BlindSpot AI (BS-AI) - Detector de Personas en Puntos Ciegos
 # Objetivo: Leer sensores PIR SR501, ultrasonico HC-SR04 e IR TCRT5000, filtrar
 #           mediciones y enviarlas por ESP-NOW al modulo receptor.
-# Integrantes: Axel y Diego
+# Integrantes: Diego Martinez Caudillo y Axel Salazar
 # ==============================================================================
 
 import network, espnow, machine

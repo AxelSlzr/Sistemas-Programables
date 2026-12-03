@@ -2,7 +2,7 @@
 
 - **Proyecto:** BlindSpot AI (BS-AI)
 - **Objetivo:** Describir la interfaz hombre-máquina de la cabina.
-- **Integrantes:** Axel y Diego
+- **Integrantes:** Diego Martínez Caudillo y Axel Salazar
 
 ## Pantalla OLED (indicador principal)
 
@@ -17,7 +17,5 @@ El diseño inicial (`Docs/BlindSpot AI - Sensores y Actuadores.pdf`) contemplaba
 - **Menos puntos de falla:** menos piezas soldadas en la placa perforada = menos falsos contactos y menos consumo de la fuente de 5 V.
 - **Fácil de ajustar:** cambiar colores, sonidos o mensajes no requiere volver a soldar.
 - **Listo para crecer:** `receptor.py` conserva `BUZZER_PIN = None`; para agregar un buzzer basta con cambiarlo a `25` (arquitectura HAL).
-
-**Cómo llega el aviso al teléfono:** [COMPLETAR]
 
 > El teléfono **no sustituye a ESP-NOW**. Los celulares no implementan ese protocolo, así que la detección y la alarma siempre viajan de ESP32 a ESP32 y se muestran en la OLED aunque el teléfono esté apagado o sin batería.

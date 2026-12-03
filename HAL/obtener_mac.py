@@ -2,7 +2,7 @@
 # Proyecto: BlindSpot AI (BS-AI) - Detector de Personas en Puntos Ciegos
 # Objetivo: Imprimir la direccion MAC de esta tarjeta ESP32. Se ejecuta en el
 #           RECEPTOR para copiar su MAC en MAC_RECEPTOR dentro de emisor.py.
-# Integrantes: Axel y Diego
+# Integrantes: Diego Martinez Caudillo y Axel Salazar
 # ==============================================================================
 import network
 
